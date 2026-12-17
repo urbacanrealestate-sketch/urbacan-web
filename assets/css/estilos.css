@@ -60,6 +60,10 @@ em{font-family:var(--serif);font-style:italic;color:var(--dorado)}
 .marca{display:flex;align-items:center;gap:.7rem;text-decoration:none;min-height:44px}
 .marca svg{width:38px;height:38px;flex:none}
 .marca b{display:block;font:500 1.05rem/1 var(--serif);letter-spacing:.2em;color:var(--texto-claro)}
+.marca .by{display:flex;align-items:center;gap:.5rem;margin-left:.3rem;padding-left:.8rem;border-left:1px solid rgba(201,160,99,.4)}
+.marca .by i{font:italic 400 .95rem/1 var(--serif);color:var(--dorado)}
+.marca .by img{height:22px;width:auto;border-radius:3px;box-shadow:0 0 0 1px rgba(201,160,99,.5)}
+@media (max-width:420px){.marca{gap:.5rem}.marca .by{padding-left:.5rem;gap:.35rem}.marca .by img{height:17px}.marca b{font-size:.92rem}}
 .marca small{display:block;font:400 .58rem/1 var(--mono);letter-spacing:.42em;color:var(--dorado);margin-top:.35rem}
 .nav{display:none}
 .nav a{font:500 .74rem/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:var(--texto-suave);padding:.9rem .2rem;transition:color .2s}
@@ -93,9 +97,10 @@ em{font-family:var(--serif);font-style:italic;color:var(--dorado)}
 /* ---------- Portada ---------- */
 .portada{position:relative;min-height:min(92svh,860px);display:flex;align-items:flex-end;overflow:hidden;isolation:isolate}
 .portada picture,.portada img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
-.portada::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(20,18,15,.35) 0%,rgba(20,18,15,.1) 30%,rgba(20,18,15,.78) 72%,var(--tinta) 100%),linear-gradient(90deg,rgba(20,18,15,.7) 0%,rgba(20,18,15,.35) 45%,rgba(20,18,15,0) 75%)}
+.portada::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(20,18,15,.1) 0%,rgba(20,18,15,0) 25%,rgba(20,18,15,.38) 50%,rgba(20,18,15,.76) 78%,var(--tinta) 100%),linear-gradient(90deg,rgba(20,18,15,.55) 0%,rgba(20,18,15,.22) 45%,rgba(20,18,15,0) 72%)}
 .portada .contenedor{padding-top:30vh;padding-bottom:clamp(2rem,6vw,4.5rem)}
 .portada h1{max-width:15ch;margin-bottom:.4em}
+.portada h1,.portada .etiqueta,.portada .intro{text-shadow:0 1px 16px rgba(20,18,15,.6)}
 .portada .intro{max-width:52ch;color:#e6dfd1;font-size:1.08rem}
 .accesos{display:grid;gap:12px;margin-top:2rem}
 @media (min-width:640px){.accesos{grid-template-columns:1fr 1fr;max-width:760px}}

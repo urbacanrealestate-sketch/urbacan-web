@@ -177,7 +177,7 @@ function cabecera(ruta) {
   const a = (t, r) => `<a href="${u(r)}"${ruta === r ? ' aria-current="page"' : ""}>${t}</a>`;
   return `<header class="cabecera">
   <div class="contenedor">
-    <a class="marca" href="${u("/")}">${EMBLEMA()}<span><b>URBACAN</b><small>REAL ESTATE</small></span></a>
+    <a class="marca" href="${u("/")}">${EMBLEMA()}<span><b>URBACAN</b><small>REAL ESTATE</small></span><span class="by"><i>by</i><img src="${u("/assets/img/inmoverse.jpg")}" width="600" height="150" alt="Inmoverse"></span></a>
     <nav class="nav" aria-label="Principal">${links.map(([t, r]) => a(t, r)).join("")}</nav>
     <div class="cab-acciones">
       <button class="btn-menu" type="button" aria-expanded="false" aria-controls="menu-movil" aria-label="Abrir menú">${I.menu}</button>
@@ -192,7 +192,7 @@ function pie() {
   return `<footer class="pie">
   <div class="contenedor">
     <div>
-      <a class="marca" href="${u("/")}">${EMBLEMA()}<span><b>URBACAN</b><small>REAL ESTATE</small></span></a>
+      <a class="marca" href="${u("/")}">${EMBLEMA()}<span><b>URBACAN</b><small>REAL ESTATE</small></span><span class="by"><i>by</i><img src="${u("/assets/img/inmoverse.jpg")}" width="600" height="150" alt="Inmoverse"></span></a>
       <p style="margin-top:1rem;max-width:38ch">${esc(sitio.lema)}.</p>
       <p>${esc(C.direccion)}</p>
     </div>
@@ -274,9 +274,9 @@ async function paginaInicio(imgs) {
 <section class="portada" aria-labelledby="titulo-portada">
   <picture>${imgTag(imgs.portada, "Playa de Las Canteras, Las Palmas de Gran Canaria", { lazy: false, prioridad: true })}</picture>
   <div class="contenedor">
-    <p class="etiqueta">Urbacan Real Estate · Las Palmas de Gran Canaria</p>
+    <p class="etiqueta">Urbacan Real Estate by Inmoverse · Las Palmas de Gran Canaria</p>
     <h1 id="titulo-portada">Tu casa junto al mar, <em>con nosotros</em> a tu lado.</h1>
-    <p class="intro">Somos una agencia inmobiliaria de Las Palmas de Gran Canaria especializada en obra nueva en la Costa Blanca y la Costa Cálida. Te ayudamos a elegir bien y te acompañamos hasta la firma.</p>
+    <p class="intro">Somos una agencia inmobiliaria en Las Palmas de Gran Canaria. Además, trabajamos en la Península con promociones seleccionadas de obra nueva en Almería, Alicante y Murcia, y con vivienda de segunda mano en toda España. Te ayudamos a elegir bien y te acompañamos hasta la firma.</p>
     <div class="accesos">${accesos}</div>
   </div>
 </section>
@@ -296,7 +296,7 @@ async function paginaInicio(imgs) {
   <div class="contenedor">
     <div class="cab-seccion aparece">
       <div><p class="etiqueta">Dónde trabajamos</p><h2 id="t-zonas">Dos destinos, un mismo equipo</h2></div>
-      <p class="texto-suave">Trabajamos en Alicante, Murcia y Almería, incluidas sus zonas costeras, y en Gran Canaria, donde tenemos nuestra oficina.</p>
+      <p class="texto-suave">Trabajamos desde Gran Canaria, donde tenemos nuestra oficina, con promociones de obra nueva en Almería, Alicante y Murcia y con vivienda de segunda mano en toda España.</p>
     </div>
     <div class="regiones">
       ${can.length ? regionCard("canarias", imgs.canarias, "Atardecer en Gran Canaria", "Viviendas en Gran Canaria, cerca del mar y de la vida de barrio.", can.length) : ""}
@@ -326,8 +326,8 @@ async function paginaInicio(imgs) {
 
 ${seccionContacto()}`;
   return pagina({
-    titulo: "Urbacan Real Estate · Obra nueva en Costa Blanca y Costa Cálida",
-    descripcion: "Agencia inmobiliaria en Las Palmas de Gran Canaria especializada en obra nueva en Costa Blanca y Costa Cálida. Propiedades en Canarias y en la Península, con atención personal hasta la firma.",
+    titulo: "Urbacan Real Estate by Inmoverse · Inmobiliaria en Las Palmas de Gran Canaria",
+    descripcion: "Agencia inmobiliaria en Las Palmas de Gran Canaria. Además, obra nueva en Almería, Alicante y Murcia y vivienda de segunda mano en toda España, con atención personal hasta la firma.",
     ruta: "/", ogImagen: "assets/img/og-urbacan.jpg", jsonld: [agenteLD()], cuerpo, claseBody: "inicio",
   });
 }
