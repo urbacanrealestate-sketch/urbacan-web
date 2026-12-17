@@ -62,8 +62,8 @@ em{font-family:var(--serif);font-style:italic;color:var(--dorado)}
 .marca b{display:block;font:500 1.05rem/1 var(--serif);letter-spacing:.2em;color:var(--texto-claro)}
 .marca .by{display:flex;align-items:center;gap:.5rem;margin-left:.3rem;padding-left:.8rem;border-left:1px solid rgba(201,160,99,.4)}
 .marca .by i{font:italic 400 .95rem/1 var(--serif);color:var(--dorado)}
-.marca .by img{height:22px;width:auto;border-radius:3px;box-shadow:0 0 0 1px rgba(201,160,99,.5)}
-@media (max-width:420px){.marca{gap:.5rem}.marca .by{padding-left:.5rem;gap:.35rem}.marca .by img{height:17px}.marca b{font-size:.92rem}}
+.marca .by img{height:36px;width:auto;border-radius:3px;box-shadow:0 0 0 1px rgba(201,160,99,.5)}
+@media (max-width:420px){.marca{gap:.5rem}.marca .by{padding-left:.45rem;gap:.3rem;margin-left:0}.marca .by i{font-size:.85rem}.marca .by img{height:26px}.marca b{font-size:.92rem}.marca small{letter-spacing:.28em;white-space:nowrap}.marca .by img{height:24px}}
 .marca small{display:block;font:400 .58rem/1 var(--mono);letter-spacing:.42em;color:var(--dorado);margin-top:.35rem}
 .nav{display:none}
 .nav a{font:500 .74rem/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:var(--texto-suave);padding:.9rem .2rem;transition:color .2s}
